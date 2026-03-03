@@ -1,0 +1,47 @@
+authors = [
+"AdaCore",
+]
+description = "GNAT Documentation Generation Tool"
+executables = [
+"gnatdoc",
+]
+licenses = "GPL-3.0-or-later WITH GCC-exception-3.1"
+maintainers = [
+"Vadim Godunko <vgodunko@gmail.com>",
+"Maxim Reznik <reznikmm@gmail.com>",
+"chouteau@adacore.com",
+"sagaert@adacore.com",
+]
+maintainers-logins = [
+"godunko",
+"reznikmm",
+"Fabien-Chouteau",
+"AldanTanneo",
+]
+name = "gnatdoc"
+project-files = [
+"gnat/libgnatdoc.gpr",
+"gnat/gnatdoc.gpr",
+]
+tags = [
+"documentation",
+"tools",
+]
+version = "26.0.0"
+website = "https://github.com/AdaCore/gnatdoc"
+[configuration]
+auto_gpr_with = false
+disabled = false
+generate_ada = true
+generate_c = false
+generate_gpr = false
+output_dir = "config"
+[[depends-on]]
+libadalang = "^26"
+libgpr2 = "^26"
+markdown = "^26"
+vss_extra = "^26"
+vss_text = "^26"
+[[forbids]]
+libgnatdoc = "*"
+
