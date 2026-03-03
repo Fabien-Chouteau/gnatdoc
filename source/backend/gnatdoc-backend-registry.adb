@@ -16,6 +16,7 @@
 ------------------------------------------------------------------------------
 
 with GNATdoc.Backend.HTML;
+with GNATdoc.Backend.JSON;
 with GNATdoc.Backend.ODF;
 with GNATdoc.Backend.RST.PT;
 with GNATdoc.Backend.Test;
@@ -34,6 +35,9 @@ package body GNATdoc.Backend.Registry is
    begin
       if Name = "html" then
          return new GNATdoc.Backend.HTML.HTML_Backend;
+
+      elsif Name = "json" then
+         return new GNATdoc.Backend.JSON.JSON_Backend;
 
       elsif Name = "odf" then
          return new GNATdoc.Backend.ODF.ODF_Backend;

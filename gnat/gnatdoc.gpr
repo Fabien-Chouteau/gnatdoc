@@ -18,6 +18,7 @@
 with "gpr2";
 with "libgnatdoc";
 with "markdown";
+with "vss_json";
 with "vss_xml_xmlada";
 with "vss_xml_templates";
 
@@ -27,6 +28,7 @@ project GNATdoc is
    for Source_Dirs use
      ("../config",
       "../source/backend",
+      "../source/backend/json",
       "../source/backend/odf",
       "../source/backend/rst",
       "../source/backend/xml_templates",
